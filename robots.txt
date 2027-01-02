@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bobdog5100.github.io/sitemap.xml
